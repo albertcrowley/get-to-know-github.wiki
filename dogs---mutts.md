@@ -1,0 +1,1 @@
+I have a mixed breed dog. She is cute.
